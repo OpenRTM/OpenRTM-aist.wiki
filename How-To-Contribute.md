@@ -60,7 +60,7 @@ Issueはリポジトリ毎に発行できるため、バグを報告するリポ
 [こちら](http://openrtm.org)を確認してみてください。
 
 ### 問い合わせ方法
-[問い合わせテンプレート](https://github.com/OpenRTM/OpenRTM-aist/issues/new?assignees=&labels=question&template=inquiry.md&title=)に問い合わせたい内容を可能な限り詳細に記載してください。
+[問い合わせテンプレート](https://github.com/OpenRTM/OpenRTM-aist/issues/new?assignees=&labels=question&template=question.md&title=)に問い合わせたい内容を可能な限り詳細に記載してください。
 
 ## Pull Request
 この節では、Pull Requestについて記載します。
