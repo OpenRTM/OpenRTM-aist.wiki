@@ -1,1 +1,1 @@
-Welcome to the OpenRTM-aist wiki!
+* [Official Website](http://openrtm.org)
